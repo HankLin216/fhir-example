@@ -1,0 +1,34 @@
+simple_extension {
+  element_data {
+    name: "PersonAge"
+  }
+  type: "Age"
+}
+
+simple_extension {
+  element_data {
+    name: "IdentifierSuffix"
+  }
+  type: "String"
+}
+
+complex_extension {
+  element_data {
+    name: "PatientNationality"
+  }
+  simple_field {
+    element_data {
+      name: "code"
+    }
+    type: "CodeableConcept"
+  }
+  simple_field {
+    element_data {
+      name: "period"
+    }
+    type: "Period"
+  }
+}
+
+
+

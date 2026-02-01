@@ -1,0 +1,7 @@
+# Enforce LF for Bazel and Proto files to avoid Windows/WSL conflicts
+*.bazel text eol=lf
+*.bzl text eol=lf
+*.prototxt text eol=lf
+*.proto text eol=lf
+BUILD text eol=lf
+WORKSPACE text eol=lf

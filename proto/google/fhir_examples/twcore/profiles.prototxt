@@ -1,0 +1,26 @@
+profile {
+  element_data {
+    name: "PatientTwCore"
+    description: "TwCore Patient Profile"
+  }
+  base_url: "http://hl7.org/fhir/StructureDefinition/Patient"
+
+  extension_slice {
+    element_data {
+      name: "age"
+      description: "Age of the person"
+    }
+    url: "https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/PersonAge"
+  }
+  extension_slice {
+    element_data {
+      name: "nationality"
+    }
+    url: "https://twcore.mohw.gov.tw/ig/twcore/StructureDefinition/PatientNationality"
+  }
+
+  # Identifier slices temporarily commented out until syntax is confirmed
+  # element {
+  #   id: "Patient.identifier:idCardNumber"
+  # }
+}
